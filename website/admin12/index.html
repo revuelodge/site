@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="../images/logo-mark-blue.png" />
+    <title>Owner Revenue Control — Revue Lodge &amp; Accommodation</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div style="display:flex;align-items:center;gap:0.75rem;">
+          <img src="../images/logo-blue.png" alt="Revue Lodge &amp; Accommodation" style="height:2.5rem;width:auto;object-fit:contain;" />
+          <span
+            style="display:inline-flex;align-items:center;gap:0.375rem;border-radius:9999px;background:var(--tint);padding:0.25rem 0.75rem;font-size:0.75rem;font-weight:700;color:var(--navy-900);"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" y1="4" x2="14" y2="4"></line><line x1="10" y1="4" x2="3" y2="4"></line><line x1="21" y1="12" x2="12" y2="12"></line><line x1="8" y1="12" x2="3" y2="12"></line><line x1="21" y1="20" x2="16" y2="20"></line><line x1="12" y1="20" x2="3" y2="20"></line><line x1="14" y1="2" x2="14" y2="6"></line><line x1="8" y1="10" x2="8" y2="14"></line><line x1="16" y1="18" x2="16" y2="22"></line></svg>
+            <span data-en="Owner Revenue Control" data-pt="Gestão / Receitas">Owner Revenue Control</span>
+          </span>
+        </div>
+
+        <div class="header-actions">
+          <div role="group" aria-label="Language switcher" class="lang-switch">
+            <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="pt">PT</button>
+          </div>
+          <a
+            href="../index.html"
+            class="btn btn-outline"
+            style="min-height:40px;padding:0 1rem;font-size:0.875rem;color:var(--navy-900);"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            <span data-en="Back to Public Site" data-pt="Voltar ao Site">Back to Public Site</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top:2.5rem;padding-bottom:3rem;">
+      <div class="g-card" style="border-radius:1.5rem;padding:1.5rem;">
+        <!-- Auth Gate -->
+        <div id="admin-auth-section" class="portal-loyalty-grid">
+          <div class="portal-lookup-col">
+            <span style="display:inline-flex;align-items:center;gap:0.375rem;border-radius:9999px;background:var(--tint);padding:0.25rem 0.875rem;font-size:0.875rem;font-weight:700;color:var(--navy-900);">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              <span>Protected Revenue Management</span>
+            </span>
+            <h1 id="auth-heading" style="margin-top:0.75rem;font-size:1.5rem;">
+              Sign in to Revenue Control Engine
+            </h1>
+            <p id="auth-desc" style="margin-top:0.5rem;color:var(--muted);"></p>
+          </div>
+
+          <form id="admin-auth-form" class="portal-status-col" style="display:flex;flex-direction:column;gap:1rem;">
+            <div>
+              <label id="auth-passcode-label" for="admin-passcode" class="field-label">
+                Admin Passcode
+              </label>
+              <input
+                id="admin-passcode"
+                type="password"
+                required
+                minlength="6"
+                placeholder="••••••••"
+                class="field-input"
+              />
+            </div>
+            <p id="admin-auth-error" class="hidden" style="font-size:0.875rem;font-weight:700;color:var(--rose);"></p>
+            <button id="auth-submit-btn" type="submit" class="btn btn-primary" style="min-height:46px;padding:0.625rem 1.5rem;font-size:0.875rem;align-self:flex-start;">
+              Unlock Revenue Engine
+            </button>
+          </form>
+        </div>
+
+        <!-- Unlocked Dashboard -->
+        <div id="admin-dashboard-section" class="hidden" style="display:flex;flex-direction:column;gap:2rem;">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--border);padding-bottom:1rem;">
+            <div>
+              <h1 style="font-size:1.5rem;">Revenue Control &amp; Yield Engine</h1>
+              <p style="font-size:0.875rem;color:var(--muted);">
+                Changes immediately update live quotes and calendar rates across all suites.
+              </p>
+            </div>
+            <button id="admin-signout-btn" type="button" class="btn btn-outline" style="min-height:40px;padding:0 1.25rem;font-size:0.875rem;color:var(--muted);">
+              Sign Out
+            </button>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card tint">
+              <p style="font-size:0.75rem;font-weight:700;color:var(--navy-900);">14-Day Occupancy</p>
+              <p id="kpi-occ" class="tabular-nums" style="margin-top:0.25rem;font-size:1.25rem;font-weight:700;color:var(--navy-900);">0%</p>
+            </div>
+            <div class="kpi-card">
+              <p style="font-size:0.75rem;font-weight:700;color:var(--muted);">Avg. Daily Rate (ADR)</p>
+              <p id="kpi-adr" class="tabular-nums" style="margin-top:0.25rem;font-size:1.25rem;font-weight:700;">0 MT</p>
+            </div>
+            <div class="kpi-card">
+              <p style="font-size:0.75rem;font-weight:700;color:var(--muted);">Projected RevPAR</p>
+              <p id="kpi-revpar" class="tabular-nums" style="margin-top:0.25rem;font-size:1.25rem;font-weight:700;">0 MT</p>
+            </div>
+            <div class="kpi-card">
+              <p style="font-size:0.75rem;font-weight:700;color:var(--muted);">Active Bookings</p>
+              <p id="kpi-bookings" class="tabular-nums" style="margin-top:0.25rem;font-size:1.25rem;font-weight:700;">0</p>
+            </div>
+            <div class="kpi-card tint">
+              <p style="font-size:0.75rem;font-weight:700;color:var(--navy-900);">Total Booked Revenue</p>
+              <p id="kpi-revenue" class="tabular-nums" style="margin-top:0.25rem;font-size:1.25rem;font-weight:700;color:var(--navy-900);">0 MT</p>
+            </div>
+          </div>
+
+          <div class="portal-dashboard-grid">
+            <form id="admin-rules-form" style="border-radius:1.5rem;background:var(--container);padding:1.25rem;display:flex;flex-direction:column;gap:1rem;">
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <h2 style="font-size:1rem;">Dynamic Pricing Parameters</h2>
+                <span id="rules-saved-badge" class="hidden" style="border-radius:9999px;background:#CCFBF1;padding:0.125rem 0.75rem;font-size:0.75rem;font-weight:700;color:#115E59;">
+                  Rules Applied
+                </span>
+              </div>
+
+              <div class="two-col-grid always-two">
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Starting Suite Base Rate (MT)</span>
+                  <input id="rule-base" type="number" min="5000" max="50000" step="50" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Breakfast / Person (MZN)</span>
+                  <input id="rule-breakfast" type="number" min="100" max="3000" step="50" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Min. Consecutive Nights</span>
+                  <input id="rule-min-nights" type="number" min="1" max="7" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Weekend Premium (%)</span>
+                  <input id="rule-weekend" type="number" min="0" max="40" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Low-Occupancy Saver (-%)</span>
+                  <input id="rule-low-occ" type="number" min="0" max="30" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">High Demand Surge (+%)</span>
+                  <input id="rule-high-occ" type="number" min="0" max="50" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Peak Occupancy Surge (+%)</span>
+                  <input id="rule-peak-occ" type="number" min="0" max="60" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+                <label style="font-size:0.875rem;">
+                  <span style="font-weight:700;">Festive Coastal Peak (+%)</span>
+                  <input id="rule-festive" type="number" min="0" max="60" class="field-input" style="min-height:40px;font-weight:700;" />
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="min-height:44px;padding:0 1.5rem;font-size:0.875rem;align-self:flex-start;">
+                Save &amp; Recalculate Rates
+              </button>
+            </form>
+
+            <div style="border:1px solid var(--border);border-radius:1.5rem;background:#fff;padding:1.25rem;">
+              <h2 style="font-size:1rem;">14-Day Dynamic Rate Forecast (Base Suite)</h2>
+              <div style="margin-top:0.75rem;max-height:320px;overflow-y:auto;">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Occ.</th>
+                      <th>Demand</th>
+                      <th style="text-align:right;">Rate</th>
+                    </tr>
+                  </thead>
+                  <tbody id="forecast-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--border);border-radius:1.5rem;background:#fff;padding:1.25rem;">
+            <h2 style="font-size:1rem;">Reservations Ledger</h2>
+            <div style="margin-top:0.75rem;overflow-x:auto;">
+              <table class="data-table" style="min-width:640px;">
+                <thead>
+                  <tr>
+                    <th>Ref</th>
+                    <th>Guest</th>
+                    <th>Suite</th>
+                    <th>Dates</th>
+                    <th style="text-align:right;">Total</th>
+                    <th style="text-align:right;">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="ledger-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/admin.js" defer></script>
+  </body>
+</html>

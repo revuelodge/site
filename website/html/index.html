@@ -1,0 +1,1222 @@
+<!doctype html>
+<html lang="en" data-base="../">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="../images/logo-mark-blue.png" />
+    <title>Revue Lodge &amp; Accommodation — Bairro Nhiuane, Ferroviário</title>
+    <meta
+      name="description"
+      content="Minimalist coastal lodge in Bairro Nhiuane, Ferroviário, Maputo — 2 minutes from Praia do Ferroviário. Book suites directly with live availability and WhatsApp checkout."
+    />
+    <meta property="og:title" content="Revue Lodge &amp; Accommodation — Bairro Nhiuane, Ferroviário" />
+    <meta
+      property="og:description"
+      content="Comfortable suites, private swimming pool, outdoor pergola veranda, and daily breakfast just 2 minutes from Praia do Ferroviário."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="../css/leaflet.css" />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body id="top">
+    <!-- Sticky Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link">
+          <img src="../images/logo-mark-blue.png" alt="" class="brand-mark" />
+          <span>Revue Lodge</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="primary-nav">
+          <a href="#booking" class="nav-link" data-i18n="nav.suites">Suites</a>
+          <a href="#gallery" class="nav-link" data-i18n="nav.gallery">Gallery</a>
+          <a href="#rates" class="nav-link" data-i18n="nav.rates">Rates</a>
+          <a href="#location" class="nav-link" data-i18n="nav.location">Location</a>
+          <a href="#portal" class="nav-link" data-i18n="nav.portal">Portal</a>
+        </nav>
+
+        <div class="header-actions">
+          <div role="group" aria-label="Language switch" class="lang-switch">
+            <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="pt">PT</button>
+          </div>
+
+          <a href="#booking" class="btn btn-primary header-cta" data-i18n="nav.bookStay">Book Stay</a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer hidden">
+        <nav class="mobile-drawer-nav">
+          <a href="#booking" class="mobile-drawer-link" data-i18n="nav.suites">Suites</a>
+          <a href="#gallery" class="mobile-drawer-link" data-i18n="nav.gallery">Gallery</a>
+          <a href="#rates" class="mobile-drawer-link" data-i18n="nav.rates">Rates</a>
+          <a href="#location" class="mobile-drawer-link" data-i18n="nav.location">Location</a>
+          <a href="#portal" class="mobile-drawer-link" data-i18n="nav.portal">Portal</a>
+          <a
+            href="#booking"
+            class="btn btn-primary"
+            style="margin-top:0.5rem;min-height:44px;"
+            data-i18n="nav.bookStay"
+          >Book Stay</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Split -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div>
+                <p class="eyebrow" data-i18n="hero.eyebrow">
+                  Bairro Nhiuane, Ferroviário · 2 min from Praia do Ferroviário
+                </p>
+                <h1 class="hero-title" data-i18n="hero.title">
+                  A quiet coastal refuge built for unhurried rest.
+                </h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">
+                  Minimalist private suites, an illuminated courtyard pool, sunlit pergola verandas, and fresh daily breakfast just steps from the Ferroviário shoreline.
+                </p>
+
+                <div class="hero-picker-box">
+                  <div class="hero-picker-row">
+                    <div class="hero-suite-select-wrap">
+                      <label for="hero-suite-jump" data-i18n="hero.previewLabel">
+                        Select Room to Preview
+                      </label>
+                      <select id="hero-suite-jump"></select>
+                    </div>
+                    <a href="#booking" class="btn btn-primary hero-btn-primary" data-i18n="hero.primaryCta">
+                      Reserve Your Suite
+                    </a>
+                    <a href="#rates" class="btn btn-tonal hero-btn-secondary" data-i18n="hero.secondaryCta">
+                      Check Live Calendar
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <p class="hero-meta" data-i18n="hero.meta">
+                Suites from 10.250 MT / night · 2-night minimum stay · Direct WhatsApp checkout
+              </p>
+            </div>
+
+            <!-- Locked 4:3 Dynamic Room Frame -->
+            <div class="hero-media">
+              <img
+                id="hero-preview-img"
+                src="../images/lodge-pool-night.jpg"
+                alt="Poolside Veranda Suite"
+                class="hero-media-img"
+              />
+              <div class="hero-media-gradient"></div>
+              <div id="hero-rate-badge" class="hero-rate-badge tabular-nums">
+                10.250 MT<span class="unit"> / night</span>
+              </div>
+              <div class="hero-media-caption">
+                <div>
+                  <p id="hero-caption-title" class="hero-caption-title">Poolside Veranda Suite</p>
+                  <p id="hero-caption-sub" class="hero-caption-sub"></p>
+                </div>
+                <div id="hero-suite-pills" class="hero-pills"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="hero-highlights" class="highlights-grid"></div>
+        </div>
+      </section>
+
+      <!-- Booking, Suites & Live Calendar -->
+      <section id="booking" class="section section-white">
+        <div class="container">
+          <div class="booking-header">
+            <div style="max-width:42rem;">
+              <p class="eyebrow" data-i18n="booking.eyebrow">Dynamic Pricing &amp; Direct Checkout</p>
+              <h2 class="section-title" data-i18n="booking.heading">Live Availability &amp; Booking</h2>
+              <p class="section-subtitle" data-i18n="booking.subheading">
+                Select your suite and dates directly on the calendar. Nightly rates adapt dynamically to seasonal and occupancy demand.
+              </p>
+            </div>
+            <span class="min-stay-badge" data-i18n="booking.minStayNotice">
+              Minimum stay of 2 consecutive nights applies to all reservations.
+            </span>
+          </div>
+
+          <div id="booking-steps-grid" class="steps-grid"></div>
+          <div id="suites-selector-strip" class="suites-strip"></div>
+
+          <div class="booking-split">
+            <!-- Calendar -->
+            <div class="calendar-panel">
+              <div class="calendar-header">
+                <div>
+                  <h3 id="calendar-suite-title" class="calendar-suite-title">Poolside Veranda Suite</h3>
+                  <p id="calendar-step-hint" class="calendar-step-hint"></p>
+                </div>
+
+                <div class="month-nav">
+                  <button type="button" id="cal-prev-month" class="month-nav-btn" aria-label="Previous month">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                  </button>
+                  <span id="calendar-month-heading" class="month-heading"></span>
+                  <button type="button" id="cal-next-month" class="month-nav-btn" aria-label="Next month">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="presets-row">
+                <span class="presets-label" data-en="Quick stay:" data-pt="Atalhos rápidos:">Quick stay:</span>
+                <button type="button" class="preset-btn" data-preset-nights="2" data-en="2 Nights (Min)" data-pt="2 Noites (Mín)">
+                  2 Nights (Min)
+                </button>
+                <button type="button" class="preset-btn" data-preset-nights="3" data-en="3-Night Weekend" data-pt="3 Noites">
+                  3-Night Weekend
+                </button>
+                <button type="button" class="preset-btn" data-preset-nights="5" data-en="5 Nights (-5% Off)" data-pt="5 Noites (-5%)">
+                  5 Nights (-5% Off)
+                </button>
+              </div>
+
+              <div id="calendar-grid" class="calendar-grid"></div>
+
+              <div class="calendar-legend">
+                <span
+                  data-en="Numbers show price in thousands per night (e.g. 10.2k = 10.250 MT)"
+                  data-pt="Valores em milhares de MT por noite (ex.: 10.2k = 10.250 MT)"
+                >
+                  Numbers show price in thousands per night (e.g. 10.2k = 10.250 MT)
+                </span>
+                <span aria-hidden="true">·</span>
+                <span data-en="Crossed out = already booked" data-pt="Riscado = já reservado">
+                  Crossed out = already booked
+                </span>
+              </div>
+
+              <p id="calendar-message" class="notice-box notice-amber hidden" style="margin-top:0.75rem;"></p>
+
+              <div class="suite-spec-box">
+                <p class="suite-spec-title" data-en="Suite Specification" data-pt="Incluído nesta Suite">
+                  Suite Specification
+                </p>
+                <p id="suite-spec-desc" class="suite-spec-desc"></p>
+                <div id="suite-amenities-list" class="suite-amenities"></div>
+              </div>
+            </div>
+
+            <!-- Right Column: Checkout Form & Confirmation -->
+            <div class="g-card checkout-panel">
+              <div id="checkout-confirmed-wrap" class="hidden" style="display:flex;flex-direction:column;gap:1.25rem;">
+                <div style="border-bottom:1px solid var(--border);padding-bottom:1rem;">
+                  <p style="display:flex;align-items:center;gap:0.4rem;font-size:0.875rem;font-weight:700;color:var(--teal);">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    <span data-en="Reservation Created" data-pt="Reserva Registada">Reservation Created</span>
+                  </p>
+                  <h3 id="conf-ref" style="margin-top:0.25rem;font-size:1.5rem;">RV-2026-0000</h3>
+                  <p id="conf-summary" style="margin-top:0.25rem;color:var(--muted);"></p>
+                </div>
+
+                <div class="quote-box">
+                  <div class="quote-row">
+                    <span data-en="Total Payable" data-pt="Total a Pagar">Total Payable</span>
+                    <span id="conf-total" class="tabular-nums" style="font-size:1.125rem;font-weight:700;color:var(--navy-900);"></span>
+                  </div>
+                  <div class="quote-row">
+                    <span data-en="Revue Circle Earned" data-pt="Pontos ganhos">Revue Circle Earned</span>
+                    <span id="conf-points" class="tabular-nums" style="font-weight:700;color:var(--teal);"></span>
+                  </div>
+                  <div id="conf-tier-row" class="quote-row hidden">
+                    <span data-en="Current Tier" data-pt="Nível Atual">Current Tier</span>
+                    <span id="conf-tier-val" style="font-weight:700;color:var(--ink);"></span>
+                  </div>
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:0.75rem;">
+                  <a
+                    id="conf-whatsapp-link"
+                    href="https://wa.me/258827057332"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-full"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span data-en="Pay &amp; Confirm on WhatsApp (+258 82 705 7332)" data-pt="Pagar &amp; Confirmar no WhatsApp (+258 82 705 7332)">Pay &amp; Confirm on WhatsApp (+258 82 705 7332)</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+
+                  <div class="two-col-grid always-two">
+                    <button type="button" id="conf-copy-btn" class="btn btn-outline" style="min-height:44px;font-size:0.875rem;">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                      <span data-en="Copy Summary" data-pt="Copiar Resumo">Copy Summary</span>
+                    </button>
+                    <button type="button" id="conf-view-email-btn" class="btn btn-outline" style="min-height:44px;font-size:0.875rem;color:var(--navy-900);">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                      <span data-en="View Confirmation Email" data-pt="Ver E-mail Enviado">View Confirmation Email</span>
+                    </button>
+                  </div>
+
+                  <button type="button" id="conf-pdf-btn" class="btn btn-tonal btn-full" style="min-height:44px;font-size:0.875rem;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    <span data-en="Download Booking Pass (PDF)" data-pt="Descarregar Comprovativo (PDF)">Download Booking Pass (PDF)</span>
+                  </button>
+                </div>
+
+                <p id="conf-email-notice" style="font-size:0.875rem;color:var(--muted);"></p>
+
+                <button type="button" id="conf-another-btn" class="text-link-btn" data-en="Book another stay" data-pt="Fazer outra reserva">
+                  Book another stay
+                </button>
+              </div>
+
+              <div id="checkout-form-wrap">
+                <form id="booking-form" class="checkout-form">
+                  <div class="checkout-header">
+                    <h3 data-en="Your Stay Summary" data-pt="Resumo da Sua Estadia">Your Stay Summary</h3>
+                    <p data-en="Check-in from 14:00 · Check-out by 11:00" data-pt="Entrada a partir das 14:00 · Saída até às 11:00">
+                      Check-in from 14:00 · Check-out by 11:00
+                    </p>
+                  </div>
+
+                  <div class="dates-box">
+                    <div>
+                      <label for="bk-checkin" data-en="Arrival Date (Check-in)" data-pt="Dia de Entrada">Arrival Date (Check-in)</label>
+                      <input id="bk-checkin" type="date" required />
+                    </div>
+                    <div class="dates-box-right">
+                      <label for="bk-checkout" data-en="Departure Date (Check-out)" data-pt="Dia de Saída">Departure Date (Check-out)</label>
+                      <input id="bk-checkout" type="date" required />
+                    </div>
+                  </div>
+
+                  <div class="two-col-grid always-two">
+                    <div>
+                      <label for="bk-guests" class="field-label" data-en="Guests" data-pt="Hóspedes">Guests</label>
+                      <select id="bk-guests" class="field-input"></select>
+                    </div>
+                    <div>
+                      <label for="bk-breakfast" class="field-label" data-en="Breakfast" data-pt="Pequeno-Almoço">Breakfast</label>
+                      <select id="bk-breakfast" class="field-input"></select>
+                    </div>
+                  </div>
+                  <p id="bk-breakfast-details" style="font-size:0.875rem;color:var(--muted);"></p>
+
+                  <div id="quote-error-box" class="notice-box notice-rose hidden"></div>
+                  <div id="live-quote-box" class="quote-box"></div>
+
+                  <div style="display:flex;flex-direction:column;gap:0.75rem;border-top:1px solid var(--border);padding-top:0.75rem;">
+                    <div>
+                      <label for="bk-name" class="field-label" data-en="Your Full Name" data-pt="Seu Nome Completo">Your Full Name</label>
+                      <input id="bk-name" type="text" required placeholder="Ana Mondlane" class="field-input" />
+                    </div>
+
+                    <div class="two-col-grid">
+                      <div>
+                        <label for="bk-email" class="field-label" data-en="Your Email Address" data-pt="Seu E-mail">Your Email Address</label>
+                        <input id="bk-email" type="email" required placeholder="ana@example.com" class="field-input" />
+                      </div>
+                      <div>
+                        <label for="bk-phone" class="field-label" data-en="Your WhatsApp / Phone" data-pt="Seu WhatsApp / Telefone">Your WhatsApp / Phone</label>
+                        <input id="bk-phone" type="tel" required placeholder="+258 84 000 0000" class="field-input" />
+                      </div>
+                    </div>
+
+                    <div id="checkout-loyalty-chip" class="loyalty-chip-box hidden"></div>
+
+                    <div>
+                      <button
+                        type="button"
+                        id="bk-more-options-btn"
+                        class="text-link-btn"
+                        data-en="Add arrival note or email/loyalty preferences (optional)"
+                        data-pt="Adicionar pedido especial ou preferências (opcional)"
+                      >
+                        Add arrival note or email/loyalty preferences (optional)
+                      </button>
+
+                      <div id="bk-more-options-box" class="more-options-box hidden">
+                        <div>
+                          <label for="bk-requests" class="field-label" data-en="Arrival Time or Special Requests" data-pt="Pedidos Especiais (Opcional)">
+                            Arrival Time or Special Requests
+                          </label>
+                          <input id="bk-requests" type="text" class="field-input" style="min-height:40px;font-size:0.875rem;" />
+                        </div>
+                        <label class="checkbox-row">
+                          <input id="bk-consent-emails" type="checkbox" checked />
+                          <span data-i18n="booking.privacyEmails">Send automated booking confirmation email &amp; receipt.</span>
+                        </label>
+                        <label class="checkbox-row">
+                          <input id="bk-consent-loyalty" type="checkbox" checked />
+                          <span data-i18n="booking.privacyLoyalty">Enroll or update my Revue Circle loyalty points balance.</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <label class="checkbox-row" style="border-top:1px solid var(--border);padding-top:0.75rem;">
+                    <input id="bk-consent-essential" type="checkbox" checked required />
+                    <span data-i18n="booking.privacyRequired">
+                      I agree to Revue Lodge using my details to reserve and confirm this stay.
+                    </span>
+                  </label>
+
+                  <p id="bk-submit-error" class="notice-box notice-rose hidden"></p>
+
+                  <div class="notice-box notice-neutral">
+                    <strong style="color:var(--ink);" data-en="No card needed now:" data-pt="Sem cartão agora:">
+                      No card needed now:
+                    </strong>
+                    <span
+                      data-en="1. Hold your dates · 2. Receive instant email confirmation · 3. Pay via M-Pesa, e-Mola, or transfer on WhatsApp."
+                      data-pt="1. Guarde as datas · 2. Receba o recibo por e-mail · 3. Pague via M-Pesa, e-Mola ou transferência no WhatsApp."
+                    >
+                      1. Hold your dates · 2. Receive instant email confirmation · 3. Pay via M-Pesa, e-Mola, or transfer on WhatsApp.
+                    </span>
+                  </div>
+
+                  <button type="submit" id="bk-submit-btn" class="btn btn-primary btn-full">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    <span data-i18n="booking.confirmBtn">Confirm &amp; Pay on WhatsApp</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photo Gallery -->
+      <section id="gallery" class="section section-white">
+        <div class="container">
+          <div class="gallery-header">
+            <div style="max-width:36rem;">
+              <p class="eyebrow" data-en="Property Photography" data-pt="Fotografia Real do Alojamento">
+                Property Photography
+              </p>
+              <h2 class="section-title" data-en="Spaces built for calm, privacy, and coastal light." data-pt="Espaços pensados para descanso e privacidade.">
+                Spaces built for calm, privacy, and coastal light.
+              </h2>
+            </div>
+
+            <div role="tablist" aria-label="Gallery category filter" class="tablist">
+              <button type="button" role="tab" class="tab-btn active" data-gallery-filter="all" data-en="All" data-pt="Tudo">All</button>
+              <button type="button" role="tab" class="tab-btn" data-gallery-filter="suites" data-en="Suites" data-pt="Suites">Suites</button>
+              <button type="button" role="tab" class="tab-btn" data-gallery-filter="pool" data-en="Pool &amp; Veranda" data-pt="Piscina &amp; Varanda">Pool &amp; Veranda</button>
+              <button type="button" role="tab" class="tab-btn" data-gallery-filter="grounds" data-en="Coastal Grounds" data-pt="Envolvente">Coastal Grounds</button>
+            </div>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Transparent Rates & Policies -->
+      <section id="rates" class="section section-surface">
+        <div class="container">
+          <div style="max-width:42rem;">
+            <p class="eyebrow" data-en="Transparent Rates &amp; Policies" data-pt="Preços &amp; Informações Transparentes">
+              Transparent Rates &amp; Policies
+            </p>
+            <h2
+              class="section-title"
+              data-en="Clear rates per suite, optional breakfast, and simple house guidelines."
+              data-pt="Preços claros por suite, pequeno-almoço opcional e regras simples."
+            >
+              Clear rates per suite, optional breakfast, and simple house guidelines.
+            </h2>
+          </div>
+
+          <div class="pricing-grid">
+            <div class="pricing-navy-card">
+              <div>
+                <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;">
+                  <p style="font-size:0.875rem;font-weight:700;color:var(--tonal);" data-en="Nightly Rates by Suite" data-pt="Tarifas por Suite (Base por Noite)">
+                    Nightly Rates by Suite
+                  </p>
+                  <img src="../images/logo-mark-white.png" alt="" style="height:2rem;width:auto;opacity:0.9;object-fit:contain;" />
+                </div>
+
+                <div style="margin-top:0.75rem;display:flex;align-items:baseline;gap:0.5rem;">
+                  <span style="font-size:0.875rem;font-weight:700;color:var(--tonal);" data-en="From" data-pt="Desde">From</span>
+                  <span id="rates-starting-price" class="tabular-nums" style="font-size:2.25rem;font-weight:700;letter-spacing:-0.02em;">10.250 MT</span>
+                  <span style="color:#E2E8F0;" data-en="/ night" data-pt="/ noite">/ night</span>
+                </div>
+                <p id="rates-min-stay-desc" style="margin-top:0.375rem;font-size:0.875rem;line-height:1.5;color:#E2E8F0;"></p>
+
+                <div id="rates-suite-list" class="suite-rate-list"></div>
+
+                <div class="pricing-adjustments">
+                  <p style="font-size:0.75rem;font-weight:700;color:var(--tonal);" data-en="How calendar dates adjust your nightly price:" data-pt="Como o preço final é calculado no calendário:">
+                    How calendar dates adjust your nightly price:
+                  </p>
+                  <div style="display:flex;justify-content:space-between;">
+                    <span data-en="Quiet midweek dates" data-pt="Dias calmos (baixa procura)">Quiet midweek dates</span>
+                    <span id="rates-low-pct" class="tabular-nums" style="font-weight:700;color:#fff;">-5%</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;">
+                    <span data-en="Weekend nights (Fri–Sat)" data-pt="Fim de semana (Sex–Sáb)">Weekend nights (Fri–Sat)</span>
+                    <span id="rates-weekend-pct" class="tabular-nums" style="font-weight:700;color:#fff;">+6%</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;">
+                    <span id="rates-longstay-label">Extended stays (5+ nights)</span>
+                    <span id="rates-longstay-pct" class="tabular-nums" style="font-weight:700;color:#fff;">-5%</span>
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="#booking"
+                class="btn"
+                style="margin-top:1.5rem;min-height:48px;background:#fff;color:var(--navy-900);padding:0.625rem 1.5rem;"
+                data-en="Check Exact Dates on Calendar"
+                data-pt="Ver Preço Total no Calendário"
+              >
+                Check Exact Dates on Calendar
+              </a>
+            </div>
+
+            <div class="pricing-right-col">
+              <div class="g-card info-panel-card">
+                <div>
+                  <p style="font-size:0.875rem;font-weight:700;color:var(--muted);" data-en="Morning Breakfast (Optional)" data-pt="Pequeno-Almoço (Opcional)">
+                    Morning Breakfast (Optional)
+                  </p>
+                  <div style="margin-top:0.5rem;display:flex;align-items:baseline;gap:0.5rem;">
+                    <span id="rates-breakfast-price" class="tabular-nums" style="font-size:1.5rem;font-weight:700;color:var(--navy-900);">400 MZN</span>
+                    <span style="font-size:0.875rem;color:var(--muted);" data-en="per person / night" data-pt="por pessoa / noite">per person / night</span>
+                  </div>
+                  <ul id="rates-breakfast-menu" style="margin-top:1.25rem;display:flex;flex-direction:column;gap:0.625rem;font-size:0.875rem;"></ul>
+                </div>
+                <p
+                  style="margin-top:1.5rem;border-top:1px solid var(--border);padding-top:1rem;font-size:0.875rem;color:var(--muted);"
+                  data-en="Add for any number of guests during checkout — served fresh on your veranda."
+                  data-pt="Adicione apenas para os hóspedes que desejar durante a reserva."
+                >
+                  Add for any number of guests during checkout — served fresh on your veranda.
+                </p>
+              </div>
+
+              <div class="g-card info-panel-card">
+                <div>
+                  <p style="font-size:0.875rem;font-weight:700;color:var(--muted);" data-en="Guest &amp; Tranquility Policy" data-pt="Normas para Hóspedes">
+                    Guest &amp; Tranquility Policy
+                  </p>
+                  <h3 style="margin-top:0.5rem;font-size:1.25rem;" data-en="Quiet Coastal Standard" data-pt="Ambiente Privado &amp; Seguro">
+                    Quiet Coastal Standard
+                  </h3>
+                  <ul id="rates-house-rules" style="margin-top:1rem;display:flex;flex-direction:column;gap:0.75rem;font-size:0.875rem;line-height:1.55;color:var(--muted);"></ul>
+                </div>
+                <div
+                  style="margin-top:1rem;border-top:1px solid var(--border);padding-top:1rem;font-size:0.875rem;font-weight:700;color:var(--navy-900);"
+                  data-en="Check-in 14:00 · Check-out 11:00 · Visitors until 23:30"
+                  data-pt="Check-in 14:00 · Check-out 11:00 · Visitantes até 23:30"
+                >
+                  Check-in 14:00 · Check-out 11:00 · Visitors until 23:30
+                </div>
+              </div>
+
+              <div class="g-card span-2-sm" style="border-radius:1.5rem;padding:1.5rem;">
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+                  <div>
+                    <p style="font-size:0.875rem;font-weight:700;color:var(--muted);" data-en="Revue Circle Loyalty" data-pt="Programa de Fidelidade">
+                      Revue Circle Loyalty
+                    </p>
+                    <h3 style="margin-top:0.25rem;font-size:1.25rem;" data-en="Automatic rewards for returning travelers" data-pt="Benefícios automáticos para clientes habituais">
+                      Automatic rewards for returning travelers
+                    </h3>
+                  </div>
+                  <a href="#portal" class="btn btn-tonal" style="min-height:40px;padding:0 1rem;font-size:0.875rem;" data-en="View Loyalty Portal" data-pt="Consultar meus pontos">
+                    View Loyalty Portal
+                  </a>
+                </div>
+                <div class="loyalty-tiers-grid">
+                  <div class="tier-box">
+                    <p style="font-weight:700;">Explorer</p>
+                    <p class="tabular-nums" style="margin-top:0.25rem;font-size:0.875rem;font-weight:700;color:var(--navy-900);">0 – 499 pts</p>
+                    <p style="margin-top:0.25rem;font-size:0.875rem;color:var(--muted);" data-en="10 pts per 1,000 MT spent" data-pt="10 pts por 1.000 MT gastos">10 pts per 1,000 MT spent</p>
+                  </div>
+                  <div class="tier-box">
+                    <p style="font-weight:700;">Coastal Member</p>
+                    <p class="tabular-nums" style="margin-top:0.25rem;font-size:0.875rem;font-weight:700;color:var(--navy-900);">500+ pts · 2+ stays</p>
+                    <p style="margin-top:0.25rem;font-size:0.875rem;color:var(--muted);" data-en="5% automatic suite discount" data-pt="5% desconto direto na tarifa">5% automatic suite discount</p>
+                  </div>
+                  <div class="tier-box featured">
+                    <p style="font-weight:700;color:var(--tonal-ink);">Resident Patron</p>
+                    <p class="tabular-nums" style="margin-top:0.25rem;font-size:0.875rem;font-weight:700;color:var(--navy-900);">1,500+ pts · 5+ stays</p>
+                    <p style="margin-top:0.25rem;font-size:0.875rem;color:var(--navy-900);" data-en="10% discount + early check-in priority" data-pt="10% desconto + prioridade check-in">10% discount + early check-in priority</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section section-white">
+        <div class="container">
+          <div style="max-width:42rem;">
+            <p class="eyebrow" data-en="Guest Reviews" data-pt="Experiências Verificadas">Guest Reviews</p>
+            <h2
+              class="section-title"
+              data-en="Trusted by coastal travelers and returning regional guests."
+              data-pt="O que dizem os hóspedes que regressam ao Revue Lodge."
+            >
+              Trusted by coastal travelers and returning regional guests.
+            </h2>
+          </div>
+          <div id="testimonials-grid" class="testimonials-grid"></div>
+        </div>
+      </section>
+
+      <!-- Location & Map -->
+      <section id="location" class="section section-surface">
+        <div class="container">
+          <div class="booking-header">
+            <div style="max-width:36rem;">
+              <p class="eyebrow" data-en="Location &amp; Access" data-pt="Localização &amp; Direções">Location &amp; Access</p>
+              <h2
+                class="section-title"
+                data-en="Bairro Nhiuane, Ferroviário — two minutes from the beach."
+                data-pt="Bairro Nhiuane, Ferroviário — a 2 minutos da praia."
+              >
+                Bairro Nhiuane, Ferroviário — two minutes from the beach.
+              </h2>
+              <p
+                class="section-subtitle"
+                data-en="Just past Rua da Mesquita, 2 minutes on foot from Praia do Ferroviário, Maputo."
+                data-pt="Após a Rua da Mesquita, a 2 min a pé da Praia do Ferroviário, Maputo."
+              >
+                Just past Rua da Mesquita, 2 minutes on foot from Praia do Ferroviário, Maputo.
+              </p>
+            </div>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=-25.8968,32.6426"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              style="min-height:46px;padding:0.625rem 1.5rem;font-size:0.875rem;align-self:flex-start;"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+              <span data-en="Open Directions in Google Maps" data-pt="Abrir no Google Maps">Open Directions in Google Maps</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
+
+          <div class="location-split">
+            <div id="landmarks-list" class="landmarks-col"></div>
+
+            <div class="map-col">
+              <div class="map-floating-bar">
+                <div class="map-floating-card">
+                  <img src="../images/logo-mark-blue.png" alt="" style="height:1.5rem;width:auto;object-fit:contain;" />
+                  <div style="font-size:0.75rem;">
+                    <p style="font-weight:700;color:var(--navy-900);">Revue Lodge · Bairro Nhiuane</p>
+                    <p class="tabular-nums" style="color:var(--muted);">-25.8968, 32.6426</p>
+                  </div>
+                </div>
+              </div>
+              <div id="lodge-map" class="map-canvas"></div>
+              <div id="map-offline-notice" class="map-offline-bar hidden">
+                Interactive pins active · Coordinates: <strong>-25.8968, 32.6426</strong> (Bairro Nhiuane, Ferroviário).
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Reception -->
+      <section id="contact" class="section section-white">
+        <div class="container">
+          <div class="contact-split">
+            <div class="contact-info-col" style="display:flex;flex-direction:column;justify-content:space-between;">
+              <div>
+                <p class="eyebrow" data-en="Direct Reception" data-pt="Contacto Direto">Direct Reception</p>
+                <h2
+                  class="section-title"
+                  data-en="Questions about group stays, airport transfers, or arrival times?"
+                  data-pt="Fale connosco para estadias prolongadas ou pedidos especiais."
+                >
+                  Questions about group stays, airport transfers, or arrival times?
+                </h2>
+                <p
+                  class="section-subtitle"
+                  data-en="Our reception desk responds directly on WhatsApp and email to prepare your arrival in Bairro Nhiuane."
+                  data-pt="Respondemos rapidamente por WhatsApp ou e-mail para preparar a sua chegada ao Bairro Nhiuane."
+                >
+                  Our reception desk responds directly on WhatsApp and email to prepare your arrival in Bairro Nhiuane.
+                </p>
+
+                <div style="margin-top:2rem;border-top:1px solid var(--border);padding-top:1.5rem;display:flex;flex-direction:column;gap:1rem;">
+                  <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy-900)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:0.15rem;" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <div>
+                      <p style="font-weight:700;">WhatsApp &amp; Phone</p>
+                      <a
+                        href="https://wa.me/258827057332"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="tabular-nums"
+                        style="font-weight:700;color:var(--navy-900);text-decoration:underline;text-underline-offset:4px;"
+                      >
+                        +258 82 705 7332
+                      </a>
+                    </div>
+                  </div>
+                  <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy-900)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:0.15rem;" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <div>
+                      <p style="font-weight:700;" data-en="Lodge Address" data-pt="Endereço">Lodge Address</p>
+                      <p style="font-size:0.875rem;color:var(--muted);">
+                        Bairro Nhiuane, Ferroviário (após a Rua da Mesquita, a 2 min da Praia do Ferroviário)
+                      </p>
+                    </div>
+                  </div>
+                  <div style="display:flex;align-items:flex-start;gap:0.75rem;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--navy-900)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:0.15rem;" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <div>
+                      <p style="font-weight:700;">Reception Hours</p>
+                      <p
+                        style="font-size:0.875rem;color:var(--muted);"
+                        data-en="Check-in 14:00 · Visitors welcome until 23:30"
+                        data-pt="Check-in 14:00 · Visitantes até às 23:30"
+                      >
+                        Check-in 14:00 · Visitors welcome until 23:30
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href="https://wa.me/258827057332"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-tonal"
+                style="margin-top:2rem;min-height:48px;padding:0.625rem 1.5rem;align-self:flex-start;"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <span data-en="Message on WhatsApp" data-pt="Conversar no WhatsApp">Message on WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="contact-form-col">
+              <div id="contact-submitted" class="hidden" style="display:flex;flex-direction:column;gap:1rem;padding:1.5rem 0;">
+                <p style="display:flex;align-items:center;gap:0.4rem;font-size:0.875rem;font-weight:700;color:var(--teal);">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                  <span data-en="Inquiry Received" data-pt="Mensagem Recebida">Inquiry Received</span>
+                </p>
+                <h3
+                  style="font-size:1.5rem;"
+                  data-en="Thank you — our desk has logged your inquiry."
+                  data-pt="Obrigado pelo seu contacto."
+                >
+                  Thank you — our desk has logged your inquiry.
+                </h3>
+                <p id="cnt-submitted-ref" style="font-size:0.875rem;font-weight:700;color:var(--muted);"></p>
+                <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+                  <a
+                    id="cnt-whatsapp-followup"
+                    href="https://wa.me/258827057332"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                    style="min-height:44px;padding:0.625rem 1.5rem;font-size:0.875rem;"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    <span data-en="Continue on WhatsApp" data-pt="Continuar no WhatsApp">Continue on WhatsApp</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <button
+                    type="button"
+                    id="cnt-send-another"
+                    class="btn btn-outline"
+                    style="min-height:44px;padding:0.625rem 1.25rem;font-size:0.875rem;"
+                    data-en="Send another inquiry"
+                    data-pt="Enviar outra mensagem"
+                  >
+                    Send another inquiry
+                  </button>
+                </div>
+              </div>
+
+              <form id="contact-form" style="display:flex;flex-direction:column;gap:1rem;">
+                <div class="two-col-grid">
+                  <div>
+                    <label for="cnt-name" class="field-label" data-en="Full Name" data-pt="Nome">Full Name</label>
+                    <input id="cnt-name" type="text" required placeholder="Carlos Matola" class="field-input" />
+                  </div>
+                  <div>
+                    <label for="cnt-email" class="field-label">Email</label>
+                    <input id="cnt-email" type="email" required placeholder="carlos@example.com" class="field-input" />
+                  </div>
+                </div>
+
+                <div class="two-col-grid">
+                  <div>
+                    <label for="cnt-phone" class="field-label" data-en="WhatsApp / Phone" data-pt="WhatsApp / Telefone">WhatsApp / Phone</label>
+                    <input id="cnt-phone" type="tel" placeholder="+258 82 ..." class="field-input" />
+                  </div>
+                  <div>
+                    <label for="cnt-subject" class="field-label" data-en="Subject" data-pt="Assunto">Subject</label>
+                    <select id="cnt-subject" class="field-input">
+                      <option value="Suite Availability &amp; Group Inquiry">Suite Availability &amp; Group Inquiry</option>
+                      <option value="Extended Stay Corporate Rate">Extended Stay / Corporate Rate</option>
+                      <option value="Airport Transfer &amp; Directions">Airport Transfer &amp; Directions</option>
+                      <option value="Breakfast &amp; Dietary Request">Breakfast &amp; Dietary Request</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="cnt-msg" class="field-label" data-en="Message" data-pt="Mensagem">Message</label>
+                  <textarea id="cnt-msg" rows="4" required class="field-textarea"></textarea>
+                </div>
+
+                <label class="checkbox-row">
+                  <input type="checkbox" checked required />
+                  <span
+                    data-en="I agree to Revue Lodge using these details solely to reply to my inquiry."
+                    data-pt="Concordo que o Revue Lodge utilize estes dados apenas para responder ao meu pedido."
+                  >
+                    I agree to Revue Lodge using these details solely to reply to my inquiry.
+                  </span>
+                </label>
+
+                <p id="cnt-error" class="notice-box notice-rose hidden"></p>
+
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  style="min-height:48px;padding:0.625rem 1.75rem;align-self:flex-start;"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                  <span data-en="Send Inquiry" data-pt="Enviar Mensagem">Send Inquiry</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guest Loyalty & Privacy Portal -->
+      <section id="portal" class="section section-surface">
+        <div class="container">
+          <div class="gallery-header">
+            <div style="max-width:42rem;">
+              <p class="eyebrow" data-en="Guest Rewards &amp; Privacy Center" data-pt="Serviços para Hóspedes &amp; Privacidade">
+                Guest Rewards &amp; Privacy Center
+              </p>
+              <h2 class="section-title" data-en="Your Loyalty &amp; Privacy" data-pt="Os Seus Pontos e Dados Pessoais">
+                Your Loyalty &amp; Privacy
+              </h2>
+            </div>
+
+            <div role="tablist" aria-label="Guest portal sections" class="tablist" style="border:1px solid var(--border);">
+              <button
+                type="button"
+                role="tab"
+                class="tab-btn active"
+                data-portal-tab="loyalty"
+                style="display:inline-flex;align-items:center;gap:0.4rem;"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                <span data-en="Revue Circle Rewards" data-pt="Pontos Revue Circle">Revue Circle Rewards</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                class="tab-btn"
+                data-portal-tab="privacy"
+                style="display:inline-flex;align-items:center;gap:0.4rem;"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                <span data-en="My Data &amp; Privacy" data-pt="Meus Dados &amp; Privacidade">My Data &amp; Privacy</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Loyalty Tab -->
+          <div id="portal-tab-loyalty" class="g-card portal-card">
+            <div class="portal-loyalty-grid">
+              <div class="portal-lookup-col">
+                <h3 style="font-size:1.25rem;" data-en="Check Revue Circle Loyalty Status" data-pt="Consultar Pontos Revue Circle">
+                  Check Revue Circle Loyalty Status
+                </h3>
+                <p
+                  style="margin-top:0.5rem;color:var(--muted);"
+                  data-en="Earn 10 points per 1,000 MT spent and unlock automatic suite discounts starting from your second stay."
+                  data-pt="Ganhe 10 pontos por cada 1.000 MT gastos e desbloqueie descontos automáticos a partir da segunda estadia."
+                >
+                  Earn 10 points per 1,000 MT spent and unlock automatic suite discounts starting from your second stay.
+                </p>
+
+                <form id="loyalty-lookup-form" style="margin-top:1.25rem;display:flex;gap:0.5rem;">
+                  <input
+                    id="portal-loyalty-email"
+                    type="email"
+                    required
+                    placeholder="guest@revuelodge.co.mz"
+                    class="field-input"
+                    style="margin-top:0;flex:1;"
+                  />
+                  <button
+                    type="submit"
+                    class="btn btn-primary"
+                    style="min-height:44px;padding:0 1.5rem;font-size:0.875rem;"
+                    data-en="Lookup"
+                    data-pt="Verificar"
+                  >
+                    Lookup
+                  </button>
+                </form>
+
+                <p
+                  style="margin-top:0.5rem;font-size:0.875rem;color:var(--muted);"
+                  data-en="Try guest@revuelodge.co.mz or the email used on your reservation."
+                  data-pt="Dica: experimente guest@revuelodge.co.mz ou o e-mail usado na sua reserva."
+                >
+                  Try guest@revuelodge.co.mz or the email used on your reservation.
+                </p>
+              </div>
+
+              <div id="portal-loyalty-card" class="portal-status-col"></div>
+            </div>
+          </div>
+
+          <!-- Privacy Tab -->
+          <div id="portal-tab-privacy" class="g-card portal-card hidden">
+            <div id="privacy-status-banner" class="notice-box notice-teal hidden" style="margin-bottom:1.25rem;"></div>
+
+            <div id="privacy-verify-wrap" class="portal-loyalty-grid">
+              <div class="portal-lookup-col">
+                <h3 style="font-size:1.25rem;" data-en="Manage Your Data &amp; Preferences" data-pt="Gerir os Seus Dados &amp; Preferências">
+                  Manage Your Data &amp; Preferences
+                </h3>
+                <p
+                  style="margin-top:0.5rem;line-height:1.6;color:var(--muted);"
+                  data-en="Choose which emails or rewards you want, update your contact details, download a clean PDF summary of your stays, or delete your personal details anytime."
+                  data-pt="Escolha quais comunicações deseja receber, atualize o seu nome ou telefone, descarregue um PDF com todo o seu histórico de estadias ou apague os seus dados quando quiser."
+                >
+                  Choose which emails or rewards you want, update your contact details, download a clean PDF summary of your stays, or delete your personal details anytime.
+                </p>
+              </div>
+
+              <div class="portal-status-col">
+                <form id="privacy-request-form" style="display:flex;flex-direction:column;gap:1rem;">
+                  <div>
+                    <label for="gdpr-email" class="field-label" data-en="Your Guest Email" data-pt="Seu E-mail de Hóspede">
+                      Your Guest Email
+                    </label>
+                    <input id="gdpr-email" type="email" required placeholder="ana@example.com" class="field-input" />
+                  </div>
+                  <div>
+                    <label
+                      for="gdpr-ref"
+                      class="field-label"
+                      data-en="Booking Reference (Optional — leave blank to receive a 6-digit verification code)"
+                      data-pt="Código da Reserva (Opcional — se vazio enviaremos um código de 6 dígitos)"
+                    >
+                      Booking Reference (Optional — leave blank to receive a 6-digit verification code)
+                    </label>
+                    <input id="gdpr-ref" type="text" placeholder="RV-2026-1234" class="field-input" style="font-weight:700;" />
+                  </div>
+                  <p id="privacy-req-error" class="hidden" style="font-size:0.875rem;font-weight:700;color:var(--rose);"></p>
+                  <button
+                    type="submit"
+                    class="btn btn-primary"
+                    style="min-height:46px;padding:0.625rem 1.5rem;font-size:0.875rem;align-self:flex-start;"
+                    data-en="Verify &amp; Open Dashboard"
+                    data-pt="Aceder aos Meus Dados"
+                  >
+                    Verify &amp; Open Dashboard
+                  </button>
+                </form>
+
+                <form id="privacy-code-form" class="hidden" style="display:flex;flex-direction:column;gap:1rem;">
+                  <p style="color:var(--muted);">
+                    Enter the 6-digit verification code dispatched to <strong id="privacy-sent-email" style="color:var(--ink);"></strong>.
+                  </p>
+                  <p id="privacy-code-hint" class="notice-box hidden" style="background:var(--tint);color:var(--navy-900);"></p>
+                  <input id="gdpr-code" type="text" required placeholder="6-digit code" class="field-input" style="font-weight:700;" />
+                  <p id="privacy-code-error" class="hidden" style="font-size:0.875rem;font-weight:700;color:var(--rose);"></p>
+                  <div style="display:flex;gap:0.75rem;">
+                    <button type="submit" class="btn btn-primary" style="min-height:44px;padding:0 1.5rem;font-size:0.875rem;">
+                      Verify Code
+                    </button>
+                    <button type="button" id="privacy-back-btn" class="btn btn-outline" style="min-height:44px;padding:0 1.25rem;font-size:0.875rem;">
+                      Back
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div id="privacy-dashboard-wrap" class="hidden" style="display:flex;flex-direction:column;gap:2rem;">
+              <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--border);padding-bottom:1rem;">
+                <div>
+                  <p style="font-size:0.875rem;color:var(--muted);" data-en="Verified Guest Account" data-pt="Conta de Hóspede Verificada">
+                    Verified Guest Account
+                  </p>
+                  <h3 id="privacy-dash-email" style="font-size:1.25rem;"></h3>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+                  <button
+                    type="button"
+                    id="privacy-export-pdf-btn"
+                    class="btn btn-tonal"
+                    style="min-height:42px;padding:0 1.25rem;font-size:0.875rem;"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    <span data-en="Download My Records (PDF)" data-pt="Descarregar Meus Registos (PDF)">Download My Records (PDF)</span>
+                  </button>
+                  <button
+                    type="button"
+                    id="privacy-lock-btn"
+                    class="btn btn-outline"
+                    style="min-height:42px;padding:0 1.25rem;font-size:0.875rem;"
+                  >
+                    Lock Session
+                  </button>
+                </div>
+              </div>
+
+              <div class="portal-dashboard-grid">
+                <div style="border-radius:1.5rem;background:var(--container);padding:1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+                  <h4 style="font-size:1rem;">Email &amp; Rewards Preferences</h4>
+                  <label class="checkbox-row" style="justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:0.75rem;">
+                    <span>
+                      <strong style="display:block;color:var(--ink);">Essential Reservation Processing</strong>
+                      Required to hold suite dates &amp; issue stay confirmations.
+                    </span>
+                    <input type="checkbox" checked disabled />
+                  </label>
+                  <label class="checkbox-row" style="justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:0.75rem;">
+                    <span>
+                      <strong style="display:block;color:var(--ink);">Automated Confirmation Emails</strong>
+                      Send booking receipts and arrival directions by email.
+                    </span>
+                    <input id="pref-email-chk" type="checkbox" />
+                  </label>
+                  <label class="checkbox-row" style="justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:0.75rem;">
+                    <span>
+                      <strong style="display:block;color:var(--ink);">Revue Circle Loyalty Tracking</strong>
+                      Retain stay count &amp; points for automatic return discounts.
+                    </span>
+                    <input id="pref-loyalty-chk" type="checkbox" />
+                  </label>
+                  <label class="checkbox-row" style="justify-content:space-between;">
+                    <span>
+                      <strong style="display:block;color:var(--ink);">Seasonal Offers &amp; Alerts</strong>
+                      Optional seasonal coastal rate alerts.
+                    </span>
+                    <input id="pref-analytics-chk" type="checkbox" />
+                  </label>
+                </div>
+
+                <div style="display:flex;flex-direction:column;gap:1.25rem;">
+                  <form id="rectify-form" style="border-radius:1.5rem;background:var(--container);padding:1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+                    <h4 style="font-size:1rem;" data-en="Update Your Name or Phone" data-pt="Atualizar Nome ou Telefone">
+                      Update Your Name or Phone
+                    </h4>
+                    <div class="two-col-grid">
+                      <input id="rectify-name" type="text" required placeholder="Full Name" class="field-input" style="margin-top:0;min-height:42px;font-size:0.875rem;" />
+                      <input id="rectify-phone" type="tel" placeholder="Phone / WhatsApp" class="field-input" style="margin-top:0;min-height:42px;font-size:0.875rem;" />
+                    </div>
+                    <button
+                      type="submit"
+                      class="btn btn-primary"
+                      style="min-height:40px;padding:0 1.25rem;font-size:0.875rem;align-self:flex-start;"
+                      data-en="Save Changes"
+                      data-pt="Guardar Alterações"
+                    >
+                      Save Changes
+                    </button>
+                  </form>
+
+                  <div class="notice-box notice-rose" style="border-radius:1.5rem;padding:1.25rem;">
+                    <h4 style="font-size:1rem;color:var(--rose-dark);" data-en="Delete My Personal Details" data-pt="Apagar os Meus Dados Pessoais">
+                      Delete My Personal Details
+                    </h4>
+                    <p
+                      style="margin-top:0.25rem;font-size:0.875rem;"
+                      data-en="Permanently removes your name, email, phone, loyalty points, and email history from our system."
+                      data-pt="Remove permanentemente o seu nome, e-mail, telefone, pontos de fidelidade e histórico de mensagens do nosso sistema."
+                    >
+                      Permanently removes your name, email, phone, loyalty points, and email history from our system.
+                    </p>
+                    <button
+                      type="button"
+                      id="privacy-erase-btn"
+                      class="btn btn-danger"
+                      style="margin-top:0.75rem;min-height:40px;padding:0 1.25rem;font-size:0.875rem;"
+                    >
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                      <span data-en="Delete My Data" data-pt="Apagar Tudo Agora">Delete My Data</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div style="display:flex;align-items:flex-start;gap:1rem;">
+          <img src="../images/logo-white.png" alt="Revue Lodge &amp; Accommodation" style="height:4rem;width:auto;flex-shrink:0;object-fit:contain;" />
+          <div>
+            <p style="font-size:1.125rem;font-weight:700;color:#FFFFFF;">Revue Lodge &amp; Accommodation</p>
+            <p style="margin-top:0.25rem;font-size:0.875rem;">
+              Bairro Nhiuane, Ferroviário (após a Rua da Mesquita, a 2 min da Praia do Ferroviário)
+            </p>
+            <p class="tabular-nums" style="margin-top:0.25rem;font-size:0.875rem;font-weight:700;color:#FFFFFF;">
+              WhatsApp: +258 82 705 7332
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#booking">Suites</a>
+          <a href="#rates">Rates</a>
+          <a href="#location">Map</a>
+          <a href="#portal">My Data &amp; Privacy</a>
+          <a
+            href="https://wa.me/258827057332"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="display:inline-flex;align-items:center;gap:0.35rem;color:#fff;text-decoration:underline;text-underline-offset:4px;"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Action Bar -->
+    <div class="mobile-bottom-bar">
+      <a
+        href="https://wa.me/258827057332"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-tonal"
+        style="min-height:44px;flex:1;font-size:0.875rem;"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        <span>WhatsApp</span>
+      </a>
+      <a
+        href="#booking"
+        class="btn btn-primary"
+        style="min-height:44px;flex:1;font-size:0.875rem;"
+        data-en="Book Suite"
+        data-pt="Reservar Suite"
+      >
+        Book Suite
+      </a>
+    </div>
+
+    <!-- Privacy Notice Banner -->
+    <div id="privacy-banner" class="privacy-banner">
+      <p style="font-size:0.875rem;line-height:1.5;color:var(--muted);">
+        <span
+          data-en="We only keep essential details needed to confirm your stay, and you stay in full control."
+          data-pt="Guardamos apenas os dados essenciais para confirmar a sua reserva com controlo total."
+        >
+          We only keep essential details needed to confirm your stay, and you stay in full control.
+        </span>
+        <a href="#portal" style="font-weight:700;color:var(--navy-900);text-decoration:underline;" data-en="Manage preferences" data-pt="Gerir preferências">
+          Manage preferences
+        </a>
+      </p>
+      <div style="margin-top:0.75rem;display:flex;justify-content:flex-end;">
+        <button type="button" id="privacy-banner-dismiss" class="btn btn-primary" style="padding:0.375rem 1rem;font-size:0.875rem;" data-en="Got it" data-pt="Compreendi">
+          Got it
+        </button>
+      </div>
+    </div>
+
+    <!-- Snackbar -->
+    <div id="snackbar" role="status" class="snackbar hidden"></div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo gallery lightbox" class="modal-backdrop hidden">
+      <button
+        type="button"
+        id="lightbox-close"
+        aria-label="Close lightbox"
+        class="lightbox-nav-btn"
+        style="position:absolute;top:1rem;right:1rem;"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <button type="button" id="lightbox-prev" aria-label="Previous image" class="lightbox-nav-btn" style="margin-right:0.75rem;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+
+      <div style="max-height:85vh;max-width:56rem;overflow:hidden;border-radius:0.75rem;background:#0F172A;">
+        <img id="lightbox-img" src="" alt="" style="max-height:72vh;width:100%;object-fit:contain;" />
+        <div style="border-top:1px solid #1E293B;padding:1rem 1.25rem;color:#FFFFFF;">
+          <p id="lightbox-title" style="font-size:1.125rem;font-weight:700;"></p>
+          <p id="lightbox-caption" style="margin-top:0.25rem;font-size:0.875rem;color:#CBD5E1;"></p>
+        </div>
+      </div>
+
+      <button type="button" id="lightbox-next" aria-label="Next image" class="lightbox-nav-btn" style="margin-left:0.75rem;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+
+    <!-- Confirmation Email Preview Modal -->
+    <div id="email-preview-modal" role="dialog" aria-modal="true" aria-label="Automated Confirmation Email Preview" class="modal-backdrop hidden">
+      <div class="modal-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding:1rem 1.5rem;">
+          <div>
+            <p style="font-size:0.875rem;font-weight:700;color:var(--navy-900);">Confirmation Email Receipt</p>
+            <h4 id="email-modal-subject" style="font-size:1rem;"></h4>
+          </div>
+          <button
+            type="button"
+            id="email-modal-close"
+            aria-label="Close email preview"
+            class="month-nav-btn"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+        <iframe
+          id="email-modal-frame"
+          title="Confirmation Email"
+          sandbox=""
+          style="height:520px;width:100%;border:0;background:var(--surface);"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- Vendor Scripts & Application Scripts -->
+    <script src="../js/vendor/leaflet.js" defer></script>
+    <script src="../js/vendor/jspdf.umd.min.js" defer></script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/pdf.js" defer></script>
+    <script src="../js/map.js" defer></script>
+    <script src="../js/app.js" defer></script>
+  </body>
+</html>
